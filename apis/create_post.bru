@@ -1,0 +1,23 @@
+meta {
+  name: Create Post
+  type: http
+  seq: 2
+}
+
+post {
+  url: https://gram.social/api/v1/statuses
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: YOUR_TOKEN_HERE
+}
+
+body:json {
+  {
+    "status": "Your caption here #hashtag",
+    "media_ids": ["MEDIA_ID_FROM_UPLOAD"],
+    "visibility": "public"
+  }
+}

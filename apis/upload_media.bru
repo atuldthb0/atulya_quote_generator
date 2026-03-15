@@ -1,0 +1,19 @@
+meta {
+  name: Upload Media
+  type: http
+  seq: 1
+}
+
+post {
+  url: https://gram.social/api/v1/media
+  body: multipart
+  auth: bearer
+}
+
+auth:bearer {
+  token: YOUR_TOKEN_HERE
+}
+
+body:multipart {
+  file: @file(/path/to/your/image.jpg)
+}
