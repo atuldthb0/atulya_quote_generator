@@ -1,19 +1,19 @@
 meta {
-  name: Upload Media
+  name: Upload Media to Pixelfed
   type: http
   seq: 1
 }
 
 post {
   url: https://gram.social/api/v1/media
-  body: multipart
-  auth: bearer
+  body: multipartForm
+  auth: none
 }
 
-auth:bearer {
-  token: YOUR_TOKEN_HERE
+headers {
+  Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxMTAzMyIsImp0aSI6IjBlMDFhMGQ4ODdhMjM2MGQ3ZjYwZThjZGM4NzQxYjFjMmVkZDUwM2JkY2FjZDJmMjc4MGM1MGM0ZWJiMWFiZTcxNDU5YzBmNzEyNjBhZDg0IiwiaWF0IjoxNzczNTUwMTY3LjY2NzA0LCJuYmYiOjE3NzM1NTAxNjcuNjY3MDQxLCJleHAiOjE4MDUwODYxNjcuNjY0MjEyLCJzdWIiOiI4MDc5OSIsInNjb3BlcyI6WyJyZWFkIiwid3JpdGUiLCJwdXNoIl19.Qf5Q3NSs1Bos9TmJuyjWf6-ir0m1gNSocY0e_GTgxwKBlL7MV5VBAkX6zbTHsIHQ9cFv-QwhjKEtGw2nMsERpL7CtXWJ0M6AlpiNF-rE992ve148XlSdA-cjtlXryfFtGWtJ-Tv4EtqfMYqsqgqV8BmHX-NuXnwj_KD3DWrVz8rj2StX9YIczXrGlwLNPH8PMzVogNcRNPVAON_OgPIlIQkFDPLgwrHcsVoIcdQk9O-k6yBlj9eBPbgoNlrcCTVsgVvanOz2WEYduJD9LafKw46oicZrUSKMFPw6zPGDL-l6AULYy9VS2WKHSEtNFdIP4GV3bBJkuq2nZ6dlsg7t89srimHbEHIXwvs89ymxssrElZLGQw-hq9ScqBs9M2v5fXGiFv8WsM6HmloJDD3ooU3GEj8IFPlaypd5650PQbPpNCP6kmOIDg5dorG5ZHMBxhbICfR3D2LdPrXvrJRCSUAbXr553vho-zPbYJ8I1x7QpWIns5-siFkPHtkv8wW824YgmvjWGqjN_fCiJxVcFdCQM8_wE8RXOoZGZNvn9VblPLNqa40GmORDWDfGUuCvYpjgSzm_IoGylOMJdpCOTbrOA7SdBfrBPDwStQd2X82tWs-K4GP_GubNqci5BMClSq9knvKod_wuRMGIkhq-hZ4TstJjANm5pC66wyFaMXk
 }
 
-body:multipart {
-  file: @file(/path/to/your/image.jpg)
+body:multipart-form {
+  file: @file(/home/atuld/Desktop/the_big_o_company/Quotes AW/atulya_quote_generator/output/AtulyaWorld_20260315_Happiness_is_not.png)
 }
